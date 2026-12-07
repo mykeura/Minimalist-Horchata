@@ -4,7 +4,7 @@ A minimal Chrome theme in a warm, creamy palette, by Miguel Euraque.
 
 A warm cream frame, an off-white toolbar and new tab page, and a soft warm-gray text. The palette mirrors the milky beige of horchata, calm and easy to live with.
 
-![Minimalist Horchata Theme Preview](images/preview.png)
+![Minimalist Horchata Theme Preview](images/preview.jpg)
 
 ![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg?style=flat-square)
 
