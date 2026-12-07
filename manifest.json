@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
-  "version": "2.6.1",
+  "version": "2.6.2",
   "name": "Minimalist Horchata",
-  "description": "Minimalist Horchata by mykeura",
+  "description": "A minimal Chrome theme: warm cream frame, off-white surfaces, soft warm-gray text.",
   "author": "Miguel Euraque",
   "theme": {
     "colors": {
